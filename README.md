@@ -66,36 +66,61 @@ Gradient Boosting Classifier
 
 ## 📂 Project Structure
 
-
-employee_retention/
+employee-retention-ml/
 │
-├── app/
-│ ├── api/
+├── src/ # Application source code
+│ └── employee_retention/
+│ ├── api/ # FastAPI backend
 │ │ ├── main.py
 │ │ ├── schemas.py
-│ │ └── model_loader.py
+│ │ └── routes.py
 │ │
-│ ├── core/
-│ │ ├── config.py
-│ │ └── logging_config.py
-│ │
-│ ├── ml/
+│ ├── ml/ # Machine Learning logic
 │ │ ├── pipeline.py
-│ │ └── train.py
+│ │ ├── train.py
+│ │ └── inference.py
+│ │
+│ ├── core/ # Configuration & logging
+│ │ ├── config.py
+│ │ └── logging.py
 │ │
 │ └── init.py
 │
-├── streamlit_app/
+├── streamlit_app/ # Frontend application
 │ └── app.py
 │
-├── models/
+├── models/ # Saved model artifacts
 │ └── model_v1.pkl
 │
-├── data/
+├── data/ # Dataset
 │ └── aug_train.csv
 │
+├── tests/ # Unit tests
+│ └── test_api.py
+│
+├── .github/
+│ └── workflows/
+│ └── ci.yml
+│
 ├── requirements.txt
-└── README.md
+├── .gitignore
+├── README.md
+└── LICENSE
+
+
+---
+
+## 🧠 Structure Explanation
+
+- **src/** → Industry-standard source directory pattern  
+- **api/** → REST API backend (FastAPI)  
+- **ml/** → Model training and inference logic  
+- **core/** → Configuration and logging utilities  
+- **streamlit_app/** → Frontend interface  
+- **models/** → Saved trained models  
+- **data/** → Training dataset  
+- **tests/** → Unit tests (scalable architecture)  
+- **.github/workflows/** → CI/CD automation 
 
 
 ---
