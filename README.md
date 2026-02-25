@@ -212,21 +212,5 @@ Database logging
 👨‍💻 Author
 
 Your Name
+Chandru M
 Machine Learning Engineer
-
-⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
-
-
----
-
-If you'd like, I can now generate:
-
-- 🔥 A FAANG-level elite README  
-- 🐳 Docker-ready README  
-- 🏢 Enterprise-grade documentation version  
-- 📄 Resume bullet points for this project  
-- 🎯 Recruiter-optimized project description  
-
-Tell me your target role and I’ll tailor it perfectly.
