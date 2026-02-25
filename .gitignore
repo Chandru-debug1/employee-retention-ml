@@ -16,11 +16,8 @@ ENV/
 models/*.pkl
 models/*.joblib
 
-# ===============================
-# Data Files (optional)
-# ===============================
-data/*.csv
-data/*.xlsx
+
+
 
 # ===============================
 # Logs
