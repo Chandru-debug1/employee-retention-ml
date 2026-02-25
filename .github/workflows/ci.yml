@@ -30,10 +30,12 @@ jobs:
       run: |
         pip install -r requirements.txt
 
+    # 🔥 Train model BEFORE loading API
+    - name: Train ML Model
+      run: |
+        python -m app.ml.train
+
+    # Now verify API loads
     - name: Verify FastAPI app loads
       run: |
         python -c "from app.api.main import app"
-
-    - name: Check model training script
-      run: |
-        python -m app.ml.train
